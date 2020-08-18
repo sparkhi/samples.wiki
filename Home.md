@@ -1,0 +1,1 @@
+Brainvita: The game that is mentaioned here: https://en.wikipedia.org/wiki/Peg_solitaire
